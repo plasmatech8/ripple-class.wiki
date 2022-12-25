@@ -1,4 +1,4 @@
-The goal is to get the top/left offset required from the `.ripple` element to the click without any problems.
+The goal is to get the top/left offset required from the ripple target (`.ripple`) to the click coordinates without any problems with scrolling, non-static containers, or interference with child nodes on the click event.
 
 ```ts
 // Using page coordinates and element offset from non-static parent.
